@@ -1,0 +1,98 @@
+body{
+
+background: #eef2f6;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+/* TITULO */
+
+.titulo-principal{
+
+text-align:center;
+font-weight:bold;
+margin-bottom:20px;
+color:#2c3e50;
+
+}
+
+/* CONTENEDOR */
+
+.registro-container{
+
+width:420px;
+
+}
+
+/* TARJETA */
+
+.registro-card{
+
+border-radius:12px;
+overflow:hidden;
+
+}
+
+/* HEADER */
+
+.card-header{
+
+background:#1f3c66;
+color:white;
+padding:20px;
+
+}
+
+.card-header h4{
+
+margin:0;
+font-weight:bold;
+
+}
+
+.card-header p{
+
+margin:0;
+font-size:14px;
+opacity:0.9;
+
+}
+
+/* INPUTS */
+
+.input-group-text{
+
+background:#e9ecef;
+border-right:0;
+
+}
+
+.form-control{
+
+border-left:0;
+
+}
+
+/* BOTON */
+
+.btn-primary{
+
+background:#2c7be5;
+border:none;
+border-radius:30px;
+font-weight:bold;
+padding:12px;
+
+}
+
+.btn-primary:hover{
+
+background:#1a68d1;
+
+}
+.footer{
+
+margin-top:40px;
+font-size:14px;
+
+}
